@@ -36,6 +36,10 @@ Check out my latest cinematic video edit on Facebook Reels!
   <a href="https://instagram.com/OsmanEditzTrend" target="_blank">
     <img src="https://shields.io" alt="Instagram">
   </a>
+  <a 
+href="https://beacons.ai/osmaneditztrend" target="_blank">
+    <img src="https://shields.io" alt="Beacons">
+  </a>
   <a href="https://facebook.com/OsmanEditzTrend1" target="_blank">
     <img src="https://shields.io" alt="Facebook">
   </a>
